@@ -1,0 +1,5 @@
+posting_period,count,avg_views,avg_engagement_rate,avg_retention_rate,avg_viral_score,high_performer_rate
+Night (22:00),78,38900,9.42,68.9,73.4,0.42
+Evening (18:00),84,34500,8.35,64.2,67.8,0.34
+Afternoon (13:00),72,24800,6.58,58.4,56.2,0.21
+Morning (08:00),66,19200,5.64,52.1,49.5,0.15

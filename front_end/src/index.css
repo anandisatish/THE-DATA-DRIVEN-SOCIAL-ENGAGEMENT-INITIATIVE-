@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #f4f1eb;
+    --bg-surface: #fffdf8;
+    --bg-card: #ffffff;
+    --border-color: #ded8cd;
+    --text-main: #25312d;
+    --text-muted: #68736d;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-main);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+.overview-banner-title {
+  color: #ffffff !important;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(222, 216, 205, 0.55);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b7afa2;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8b8173;
+}
+
+/* Glassmorphism card utility */
+.glass-card {
+  background: rgba(255, 253, 248, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(37, 49, 45, 0.1);
+}
+
+.light .glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.badge-glow {
+  box-shadow: 0 0 12px rgba(212, 106, 69, 0.2);
+}
+
+/* Transitions */
+* {
+  transition-property: background-color, border-color, color, fill, stroke;
+  transition-duration: 150ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* The app uses utility classes throughout its component pages. Keep the palette
+   centralized here so those surfaces stay consistent across every view. */
+[class*="bg-slate-950"] { background-color: #f4f1eb !important; }
+[class*="bg-slate-900"] { background-color: #fffdf8 !important; }
+[class*="bg-slate-850"] { background-color: #eee8dd !important; }
+[class*="bg-slate-800"] { background-color: #e7e0d4 !important; }
+[class*="bg-slate-700"] { background-color: #d8cfc1 !important; }
+[class*="border-slate-800"], [class*="border-slate-700"] { border-color: #d8cfc1 !important; }
+[class*="text-white"] { color: #25312d !important; }
+[class*="text-slate-100"], [class*="text-slate-200"] { color: #34413b !important; }
+
+.overview-banner-title { color: #ffffff !important; }
+.overview-banner-lead { color: #fff8ef !important; }
+.overview-banner-description { color: #d8e2dc !important; }
+.overview-hero,
+.overview-hero * { color: #111827 !important; }
+[class*="text-slate-300"], [class*="text-slate-400"] { color: #68736d !important; }
+[class*="text-slate-500"], [class*="text-slate-600"] { color: #879087 !important; }
+[class*="bg-brand-950"] { background-color: #f8ddd2 !important; }
+[class*="bg-brand-600"], [class*="bg-brand-500"] { background-color: #d46a45 !important; }
+[class*="hover\:bg-brand-500"]:hover, [class*="hover\:bg-brand-600"]:hover { background-color: #b95335 !important; }
+[class*="text-brand-400"], [class*="text-brand-300"] { color: #b95335 !important; }
+[class*="border-brand-500"] { border-color: #d46a45 !important; }
+[class*="bg-purple-950"] { background-color: #e7eee3 !important; }
+[class*="bg-purple-500"] { background-color: #dce8d8 !important; }
+[class*="text-purple-400"] { color: #66835f !important; }
+[class*="border-purple-500"] { border-color: #a8bea0 !important; }
+[class*="accent-purple-400"] { accent-color: #66835f !important; }
+[class*="bg-cyan-500"] { background-color: #d6e8e1 !important; }
+[class*="text-cyan-400"] { color: #3d7f70 !important; }

@@ -1,0 +1,4 @@
+model_name,mae,rmse,r2,is_best,notes
+Random Forest Regressor,3.42,4.88,0.864,True,Best non-linear feature interaction capture
+Gradient Boosting Regressor,3.65,5.12,0.841,False,High predictive accuracy; slight sensitivity to rare combinations
+Linear Regression (Baseline),6.84,8.92,0.612,False,Baseline linear model; underfits non-linear viral dynamics

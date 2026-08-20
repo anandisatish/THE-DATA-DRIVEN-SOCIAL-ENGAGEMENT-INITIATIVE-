@@ -1,0 +1,21 @@
+actual_viral_score,predicted_viral_score,residual,topic
+78.5,76.2,-2.3,Social Anxiety
+45.0,48.1,3.1,Academic Burnout
+88.2,85.9,-2.3,Social Anxiety
+32.0,34.5,2.5,Dating & Relationships
+62.4,59.8,-2.6,Career Imposter Syndrome
+91.0,89.4,-1.6,Social Anxiety
+55.3,58.0,2.7,Procrastination & Focus
+71.2,68.9,-2.3,Work-Life Balance
+82.0,84.1,2.1,Academic Burnout
+39.5,41.2,1.7,Dating & Relationships
+94.5,91.8,-2.7,Social Anxiety
+67.0,65.2,-1.8,Career Imposter Syndrome
+52.8,55.1,2.3,Procrastination & Focus
+86.4,88.0,1.6,Social Anxiety
+41.0,43.2,2.2,Dating & Relationships
+77.9,75.4,-2.5,Academic Burnout
+63.5,61.9,-1.6,Work-Life Balance
+89.1,87.0,-2.1,Career Imposter Syndrome
+35.6,38.0,2.4,Dating & Relationships
+80.4,82.3,1.9,Social Anxiety

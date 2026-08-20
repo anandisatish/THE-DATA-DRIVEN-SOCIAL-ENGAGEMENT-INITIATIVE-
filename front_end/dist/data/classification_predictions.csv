@@ -1,0 +1,21 @@
+actual_high_performer,predicted_high_performer,probability_high_performer,topic
+1,1,0.92,Social Anxiety
+0,0,0.18,Academic Burnout
+1,1,0.95,Social Anxiety
+0,0,0.12,Dating & Relationships
+0,0,0.34,Career Imposter Syndrome
+1,1,0.96,Social Anxiety
+0,0,0.28,Procrastination & Focus
+1,1,0.78,Work-Life Balance
+1,1,0.88,Academic Burnout
+0,0,0.15,Dating & Relationships
+1,1,0.98,Social Anxiety
+0,0,0.42,Career Imposter Syndrome
+0,0,0.22,Procrastination & Focus
+1,1,0.91,Social Anxiety
+0,0,0.19,Dating & Relationships
+1,1,0.84,Academic Burnout
+0,0,0.38,Work-Life Balance
+1,1,0.89,Career Imposter Syndrome
+0,0,0.14,Dating & Relationships
+1,1,0.86,Social Anxiety

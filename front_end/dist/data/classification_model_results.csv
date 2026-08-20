@@ -1,0 +1,3 @@
+model_name,accuracy,precision,recall,f1_score,roc_auc,is_best,notes
+Random Forest Classifier,0.892,0.875,0.848,0.861,0.942,True,Best ROC-AUC score and balanced F1 on High Performer classification
+Logistic Regression (Standardized),0.817,0.782,0.724,0.752,0.868,False,L2 regularized baseline; interpretable log-odds coefficients

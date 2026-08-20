@@ -1,0 +1,14 @@
+{
+  "name": "social-engagement-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "React dashboard for the social engagement project.",
+  "scripts": {
+    "dev": "npm --prefix front_end run dev",
+    "start": "npm --prefix front_end run dev",
+    "platform": "python run_platform.py",
+    "build": "npm --prefix front_end run build",
+    "preview": "npm --prefix front_end run preview",
+    "install:frontend": "npm --prefix front_end install"
+  }
+}
